@@ -1,2 +1,3 @@
-api_secrets.txt
 .env
+api_secrets.txt
+/bronze
